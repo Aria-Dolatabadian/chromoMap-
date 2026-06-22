@@ -1,0 +1,3 @@
+chrom_name	chrom_start	chrom_end
+chr1	1	1000
+chr2	1	700

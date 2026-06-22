@@ -1,0 +1,13 @@
+feature1	ploidy1	feature2	ploidy2	link_value
+An76	1	An83	1	79
+An27	1	An21	1	80
+An84	1	An170	1	99
+An76	1	An79	1	98
+An115	1	An155	1	90
+An184	1	An110	1	89
+An43	1	An177	1	94
+An114	1	An90	1	99
+An115	1	An11	1	83
+An187	1	An91	1	78
+An158	1	An112	1	82
+An71	1	An164	1	97

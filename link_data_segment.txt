@@ -1,0 +1,5 @@
+feature1	ploidy1	feature2	ploidy2	link_category
+S1	1	S3	1	cat1
+S2	1	S5	1	cat2
+S4	1	S6	1	cat3
+S1	1	S6	1	cat1
